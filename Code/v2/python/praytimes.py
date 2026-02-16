@@ -103,12 +103,10 @@ class PrayTimes():
 			'params': { 'fajr': 16, 'isha': 14, 'maghrib': 4, 'midnight': 'Jafari' } }
 		,
 		'Ansar': {
-			'name': 'Ansar Custom Method',
+			'name': 'Ansar Ahmed Alhasan Method',
 			'params': {
 				'imsak': '2 min',
 				'fajr': 18.9,
-				'isha': 17,
-				'dhuhr': '0 min',
 				'maghrib': '0 min',
 				'midnight': 'Jafari',
 				'highLats': 'AngleBased'
