@@ -101,6 +101,18 @@ class PrayTimes():
 		'Jafari': {
 			'name': 'Shia Ithna-Ashari, Leva Institute, Qum',
 			'params': { 'fajr': 16, 'isha': 14, 'maghrib': 4, 'midnight': 'Jafari' } }
+		,
+		'Ansar': {
+			'name': 'Ansar Custom Method',
+			'params': {
+				'imsak': '2 min',
+				'fajr': 18.9,
+				'isha': 17,
+				'dhuhr': '0 min',
+				'maghrib': '0 min',
+				'midnight': 'Jafari',
+				'highLats': 'AngleBased'
+			} }
 	}
 
 	# Default Parameters in Calculation Methods
@@ -430,4 +442,3 @@ if __name__ == "__main__":
 	times = prayTimes.getTimes(date.today(), (43, -80), -5);
 	for i in ['Fajr', 'Sunrise', 'Dhuhr', 'Asr', 'Maghrib', 'Isha', 'Midnight']:
 		print(i+ ': '+ times[i.lower()])
-
