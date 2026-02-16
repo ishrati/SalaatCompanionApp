@@ -66,6 +66,7 @@ Makkah	 Umm al-Qura University, Makkah
 Karachi	 University of Islamic Sciences, Karachi
 Tehran	 Institute of Geophysics, University of Tehran
 Jafari	 Shia Ithna Ashari (Ja`fari)
+Ansar	 Ansar method (Fajr 18.9°, Imsak 2 min before Fajr, Maghrib 0 min, Midnight Jafari)
 
 More information on the above calculation methods is provided here.
 
@@ -73,6 +74,16 @@ More information on the above calculation methods is provided here.
 Example
 
  prayTimes.setMethod('Makkah');
+
+Ansar Method Settings
+
+The Ansar method is documented with the following parameters:
+
+- imsak: 2 min (2 minutes before Fajr)
+- fajr: 18.9
+- dhuhr: 0 min (astronomical solar noon/azimuth reference)
+- maghrib: 0 min
+- midnight: Jafari
 Adjusting Parameters
 
 The calculating parameters can be adjusted using the following function:
